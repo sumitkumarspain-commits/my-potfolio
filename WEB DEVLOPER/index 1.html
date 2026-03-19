@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Gym Template</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+/* NAVBAR */
+header{
+background:#111;
+color:white;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin-left:20px;
+text-decoration:none;
+transition:0.3s;
+}
+
+nav a:hover{
+color:red;
+}
+
+/* HERO */
+.hero{
+background:url("https://images.unsplash.com/photo-1554284126-aa88f22d8b74");
+background-size:cover;
+background-position:center;
+height:400px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero-content{
+background:rgba(0,0,0,0.6);
+padding:30px;
+}
+
+.hero h1{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.hero button{
+padding:12px 20px;
+background:red;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+/* SERVICES */
+.services{
+padding:60px;
+text-align:center;
+background:#f4f4f4;
+}
+
+.service-box{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+/* TRAINERS */
+.trainers{
+padding:60px;
+text-align:center;
+}
+
+.trainer-box{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+.trainer{
+width:200px;
+}
+
+.trainer img{
+width:100%;
+border-radius:10px;
+}
+
+/* PRICING */
+.pricing{
+padding:60px;
+text-align:center;
+background:#f4f4f4;
+}
+
+.price-box{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-top:30px;
+}
+
+.price-card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:10px;
+}
+
+.price{
+font-size:22px;
+margin:10px 0;
+}
+
+.price-card button{
+background:red;
+color:white;
+border:none;
+padding:10px;
+cursor:pointer;
+}
+
+/* CONTACT */
+.contact{
+padding:60px;
+text-align:center;
+}
+
+.form{
+width:300px;
+margin:auto;
+}
+
+.form input,
+.form textarea{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid #ccc;
+}
+
+.form button{
+width:100%;
+padding:10px;
+background:black;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+/* FOOTER */
+footer{
+background:#111;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">GYM PRO</div>
+<nav>
+<a href="#">Home</a>
+<a href="#">Services</a>
+<a href="#">Trainers</a>
+<a href="#">Pricing</a>
+<a href="#">Contact</a>
+</nav>
+</header>
+
+
+<section class="hero">
+<div class="hero-content">
+<h1>Build Your Best Body</h1>
+<p>Join the best gym in your city</p>
+<button>Join Now</button>
+</div>
+</section>
+
+
+<section class="services">
+<h2>Our Services</h2>
+<div class="service-box">
+
+<div class="card">
+<h3>Weight Training</h3>
+<p>Build muscle and strength</p>
+</div>
+
+<div class="card">
+<h3>Cardio</h3>
+<p>Improve stamina</p>
+</div>
+
+<div class="card">
+<h3>Personal Training</h3>
+<p>1-on-1 coaching</p>
+</div>
+
+</div>
+</section>
+
+
+<section class="trainers">
+<h2>Our Trainers</h2>
+
+<div class="trainer-box">
+
+<div class="trainer">
+<img src="https://via.placeholder.com/200">
+<p>Trainer 1</p>
+</div>
+
+<div class="trainer">
+<img src="https://via.placeholder.com/200">
+<p>Trainer 2</p>
+</div>
+
+<div class="trainer">
+<img src="https://via.placeholder.com/200">
+<p>Trainer 3</p>
+</div>
+
+</div>
+</section>
+
+
+<section class="pricing">
+<h2>Membership Plans</h2>
+
+<div class="price-box">
+
+<div class="price-card">
+<h3>Basic</h3>
+<p class="price">€20</p>
+<button>Join</button>
+</div>
+
+<div class="price-card">
+<h3>Standard</h3>
+<p class="price">€40</p>
+<button>Join</button>
+</div>
+
+<div class="price-card">
+<h3>Premium</h3>
+<p class="price">€70</p>
+<button>Join</button>
+</div>
+
+</div>
+</section>
+
+
+<section class="contact">
+<h2>Contact Us</h2>
+
+<div class="form">
+<input type="text" placeholder="Name">
+<input type="email" placeholder="Email">
+<textarea placeholder="Message"></textarea>
+<button>Send</button>
+</div>
+
+</section>
+
+
+<footer>
+<p>© 2026 Gym Pro Template</p>
+</footer>
+
+</body>
+</html>
