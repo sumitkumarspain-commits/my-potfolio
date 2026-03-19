@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumit Kumar | Web Designer</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background:#0f0f0f;
+            color:white;
+        }
+
+        header{
+            display:flex;
+            justify-content:space-between;
+            padding:20px 50px;
+            background:black;
+        }
+
+        header h1{
+            color:#00ffcc;
+        }
+
+        nav a{
+            color:white;
+            margin-left:20px;
+            text-decoration:none;
+        }
+
+        .hero{
+            height:90vh;
+            display:flex;
+            flex-direction:column;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+        }
+
+        .hero h2{
+            font-size:50px;
+        }
+
+        .hero p{
+            margin:20px 0;
+            font-size:18px;
+            color:#ccc;
+        }
+
+        .btn{
+            padding:12px 25px;
+            margin:10px;
+            border:none;
+            background:#00ffcc;
+            color:black;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        section{
+            padding:60px 50px;
+        }
+
+        .services, .projects{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+            gap:20px;
+        }
+
+        .card{
+            background:#1a1a1a;
+            padding:20px;
+            border-radius:10px;
+        }
+
+        .card img{
+            width:100%;
+            border-radius:10px;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:black;
+            margin-top:40px;
+        }
+
+        .highlight{
+            color:#00ffcc;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sumit</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h2>Hi, I'm <span class="highlight">Sumit</span></h2>
+    <p>I create modern and responsive websites for businesses</p>
+    
+    <a href="#projects"><button class="btn">View My Work</button></a>
+    <a href="#contact"><button class="btn">Hire Me</button></a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p style="margin-top:15px; color:#ccc;">
+        I design clean and modern websites using HTML and CSS.
+        I help small businesses build a strong online presence 
+        that attracts more customers.
+    </p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+    <h2>Services</h2>
+    <div class="services">
+        <div class="card">Landing Page Design</div>
+        <div class="card">Business Website</div>
+        <div class="card">Responsive Design</div>
+        <div class="card">Website Fix & Improvement</div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>My Work</h2>
+    <div class="projects">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="">
+            <h3>Gym Website</h3>
+            <p style="color:#ccc;">Modern gym website with pricing and contact section</p>
+            <br>
+            <a href="#"><button class="btn">Live Demo</button></a>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/400x250" alt="">
+            <h3>Restaurant Website</h3>
+            <p style="color:#ccc;">Clean restaurant design with menu and booking</p>
+            <br>
+            <a href="#"><button class="btn">Live Demo</button></a>
+        </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p style="margin-top:10px; color:#ccc;">
+        Ready to build your website? Let's work together.
+    </p>
+
+    <p style="margin-top:10px;">Email: your@email.com</p>
+    <p>Fiverr: your Fiverr link</p>
+    <p class="highlight" style="margin-top:10px;">Starting from €30</p>
+</section>
+
+<footer>
+    <p>© 2026 Sumit Kumar | Web Designer</p>
+</footer>
+
+</body>
+</html>
